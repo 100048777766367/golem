@@ -2,12 +2,6 @@
     "ledger_version": "1.0.0",
     "records": [
         {
-            "epoch": 113,
-            "timestamp": 1794679835,
-            "executed_count": 3,
-            "decision": 0.6002
-        },
-        {
             "epoch": 114,
             "timestamp": 1794700651,
             "executed_count": 3,
@@ -300,6 +294,12 @@
             "timestamp": 1796564180,
             "executed_count": 3,
             "decision": 0.5785
+        },
+        {
+            "epoch": 163,
+            "timestamp": 1796597275,
+            "executed_count": 3,
+            "decision": 0.5844
         }
     ]
 }
